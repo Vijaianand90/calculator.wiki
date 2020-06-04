@@ -30,6 +30,9 @@ This component will be the root or core component. Calculator program business l
 
 # How to handle user actions from dump control component?
 * We will have action handlers functions for every handler in App component and its reference will passed via props to control component
-* On click on any control will have reference function which is by default referring the function handler in app component.
-* 
+* On click on any control will have reference function which is by default referring to the function handler in app component.
+
+# Calculation Logic
+* The actions from the user will be converted to expression with high order precedence and low order precedence.
+ 
 
