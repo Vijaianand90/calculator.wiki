@@ -34,5 +34,6 @@ This component will be the root or core component. Calculator program business l
 
 # Calculation Logic
 * The actions from the user will be converted to expression with high order precedence and low order precedence.
+* The converted expression will be passed to **eval** function and finally we will get the summary result to display 
  
 
