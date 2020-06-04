@@ -34,6 +34,13 @@ This component will be the root or core component. Calculator program business l
 
 # Calculation Logic
 * The actions from the user will be converted to expression with high order precedence and low order precedence.
-* The converted expression will be passed to **eval** function and finally we will get the summary result to display 
+* The converted expression will be passed to **eval** function and finally we will get the summary result to display
+
+# How to handle keyboard inputs from the user?
+## React Life Cycle Mounting Phase
+### ComponentDidMount
+* This event will be triggered in the mounting phase of the component once it is rendered.
+* Once DOM element is rendered, then we will attach the event Listener to the **KeyPress **event
+* Now get the key from keypress event and Map the corresponding event handler based on the Key already we done for Click actions
  
 
