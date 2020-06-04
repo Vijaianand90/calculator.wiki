@@ -12,3 +12,7 @@ Spend a little time thinking about how the state will be represented. Do you nee
 
 # Approach
 ## Calculator Component Tree
+![Calculator](https://user-images.githubusercontent.com/63360515/83751423-752d0500-a684-11ea-921d-dd74f091f4e0.png)
+### Dump Components
+#### Control
+This component will have all controls for user interaction.we will not have any business logic in this component. Any user action performed will be replicated to Smart Component by means of Reference props.
