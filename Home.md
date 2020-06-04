@@ -2,6 +2,8 @@
 Calculator
 
 
+
+
 You probably already know how these work. Add, subtract, multiply, divide… Clicking the numbers or the operations should perform the action.
 
 For added challenge, respond to keyboard input too. You shouldn’t need to add an <input> element to make this work. If you do use an <input>, make it so that the user doesn’t need to focus the input control to type into it.
