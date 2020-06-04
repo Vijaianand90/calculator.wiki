@@ -1,7 +1,7 @@
 # Use Case
 Calculator
 
-
+![](https://user-images.githubusercontent.com/63360515/83750918-a48f4200-a683-11ea-95a7-5616f9c502ec.png)
 
 
 You probably already know how these work. Add, subtract, multiply, divide… Clicking the numbers or the operations should perform the action.
