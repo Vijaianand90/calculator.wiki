@@ -15,4 +15,21 @@ Spend a little time thinking about how the state will be represented. Do you nee
 ![Calculator](https://user-images.githubusercontent.com/63360515/83751423-752d0500-a684-11ea-921d-dd74f091f4e0.png)
 ### Dump Components
 #### Control
-This component will have all controls for user interaction.we will not have any business logic in this component. Any user action performed will be replicated to Smart Component by means of Reference props.
+This component will have all controls for user interaction.we will not have any business logic in this component. Any user action performed will be replicated to Smart Component by means of Reference props functions.
+On the Single source of truth rule basis we are not maintaining any state in this component.In other words, it will simply notifies the smart component in case of any actions.
+
+#### Resultpane
+This component only displays the result of calculations entered by end user.
+
+#### Summary
+This component displays the summary of expressions entered by end user
+
+### Smart Components
+#### App
+This component will be the root or core component. Calculator program business logic goes here. It is state-full component where it handles states of all dump components.It handles the callback functions of dump components.
+
+# How to handle user actions from dump control component?
+* We will have action handlers functions for every handler in App component and its reference will passed via props to control component
+* On click on any control will have reference function which is by default referring the function handler in app component.
+* 
+
