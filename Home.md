@@ -43,6 +43,6 @@ This component will be the root or core component. Calculator program business l
 * Once DOM element is rendered, then we will attach the event Listener to the **KeyPress **event
 * Now get the key from keypress event and Map the corresponding event handler based on the Key already we done for Click actions
  
-#Output
+# Output
 
 ![Calc_Output](https://user-images.githubusercontent.com/63360515/83967199-039bc380-a8dd-11ea-8950-275e53fa68d1.png)
